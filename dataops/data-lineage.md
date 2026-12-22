@@ -17,7 +17,7 @@ Tools and systems that manage data lineage collect metadata from various parts o
 This section lists guides that explain data lineage in more depth.
 
 {% cards %}
-{% card title="What is Data Lineage?" href="https://web.archive.org/web/20260113124648/https://www.octopai.com/what-is-data-lineage/" %}
+{% card title="What is Data Lineage?" href="https://www.octopai.com/what-is-data-lineage/" %}
 {% endcard %}
 
 {% card title="Data Lineage" href="https://www.ardoq.com/knowledge-hub/data-lineage" %}
@@ -32,7 +32,7 @@ This section lists guides that explain data lineage in more depth.
 This section lists vendors and open tools that manage data lineage.
 
 {% cards %}
-{% card title="Octopai" href="https://web.archive.org/web/20260113115255/https://www.octopai.com/" %}
+{% card title="Octopai" href="https://octopai.com/" %}
 {% endcard %}
 
 {% card title="Collibra" href="https://www.collibra.com/" %}

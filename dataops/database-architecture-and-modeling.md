@@ -25,8 +25,8 @@ This section defines data fabric and points at NetApp, IBM, Gartner, and mesh-vs
 2. (short) [Netapp](https://www.netapp.com/data-fabric/what-is-data-fabric/)
 3. (good) [IBM](https://www.ibm.com/think/topics/data-fabric) — Data Management layer, Data Ingestion Layer, Data Processing, Data Orchestration, Data Discovery, Data Access.
 4. (good) [Gartner](https://www.gartner.com/smarterwithgartner/data-fabric-architecture-is-key-to-modernizing-data-management-and-integration) — the pillars of data fabric
-5. [talend](https://web.archive.org/web/20230922045931/https://www.talend.com/resources/what-is-data-fabric/)
-6. (good but lengthy) [spiceworks](https://web.archive.org/web/20260327153501/https://www.spiceworks.com/tech/big-data/articles/what-is-data-fabric/) — architectural components, best practices
+5. [talend](https://www.talend.com/resources/what-is-data-fabric/) [found on archive](https://web.archive.org/web/20230922045931/https://www.talend.com/resources/what-is-data-fabric/)
+6. (good but lengthy) [spiceworks](https://www.spiceworks.com/tech/big-data/articles/what-is-data-fabric/) [found on archive](https://web.archive.org/web/20260327153501/https://www.spiceworks.com/tech/big-data/articles/what-is-data-fabric/) — architectural components, best practices
 7. (good) [k2view](https://www.k2view.com/what-is-data-fabric) — has a great figure of integration, storage, catalog, cleansing and masking, transformation and enrichment, governance, web services.
 8. (good) [tibco](https://www.tibco.com/reference-center/what-is-data-fabric) — application and services, dev and integration, security, storage management, transport, endpoints.
 9. [mesh vs fabric](https://www.datanami.com/2021/10/25/data-mesh-vs-data-fabric-understanding-the-differences/)
@@ -35,7 +35,7 @@ This section defines data fabric and points at NetApp, IBM, Gartner, and mesh-vs
 
 This section points at a single view of data without moving it.
 
-- [data virtualization](https://web.archive.org/web/20221203024118/http://www.ibm.com/analytics/data-virtualization) — single view without movement of data.
+- [data virtualization](https://www.ibm.com/analytics/data-virtualization) [found on archive](https://web.archive.org/web/20221203024118/http://www.ibm.com/analytics/data-virtualization) — single view without movement of data.
 
 ## Tools for deploying data models
 
