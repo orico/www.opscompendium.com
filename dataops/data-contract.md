@@ -20,7 +20,7 @@ This section covers JSON Schema, protobuf, gRPC, and schema registries for manag
 
 - [**JSON Schema**](https://json-schema.org/) is a vocabulary that allows you to **annotate** and **validate** JSON documents, [example](https://json-schema.org/learn/miscellaneous-examples).
 - protobuf & gRPC
-   - [Protobuf on git](https://github.com/protocolbuffers/protobuf/tree/main/python), [google dev](https://developers.google.com/protocol-buffers) [found on archive](https://web.archive.org/web/20230208164356/https://developers.google.com/protocol-buffers/)
+   - [Protobuf on git](https://github.com/protocolbuffers/protobuf/tree/main/python), [google dev](https://web.archive.org/web/20230208164356/https://developers.google.com/protocol-buffers/) (deprecated, found on archive)
    - [what is gRPC?](https://grpc.io/docs/what-is-grpc/introduction/)
    - [what are proto buffers, what do they solve and what are the benefits?](https://protobuf.dev/overview/)
    - gRPC — [a basic pythonic tutorial](https://grpc.io/docs/languages/python/basics/)

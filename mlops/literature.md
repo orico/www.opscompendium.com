@@ -10,7 +10,7 @@ This page is a reading list for operations: the twelve-factor method, data syste
    - [Site Reliability Workbook](https://www.amazon.com/Site-Reliability-Workbook-Practical-Implement/dp/1492029505/ref=sr_1_1?dchild=1&keywords=The+Site+Reliability+Workbook&link_code=qs&qid=1598257953&sr=8-1&tag=amznsearchff-20)
 4. [Designing Distributed Systems: patterns and paradigms](https://www.amazon.com/Designing-Distributed-Systems-Patterns-Paradigms/dp/1491983647)
 5. [Building Microservices: Designing Fine-Grained Systems](https://www.amazon.com/dp/1491950358/?coliid=I1H3OSVXC7XRBL&colid=300M9JC4311P3&psc=0&ref_=lv_ov_lig_dp_it)
-6. [Jez Humble](https://www.amazon.com/Jez-Humble/e/B003SNGS8E/ref=dp_byline_cont_pop_book_2) [found on archive](https://web.archive.org/web/20220418212455/https://www.amazon.com/Jez-Humble/e/B003SNGS8E/ref=dp_byline_cont_pop_book_2)
+6. [Jez Humble](https://www.amazon.com/Jez-Humble/e/B003SNGS8E/ref=dp_byline_cont_pop_book_2)
    - [Accelerate: software and high-performing organizations](https://www.amazon.com/Accelerate-Software-Performing-Technology-Organizations/dp/1942788339/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=)
    - [DevOps Handbook](https://www.amazon.com/DevOps-Handbook-World-Class-Reliability-Organizations/dp/1942788002/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=)
    - [Continuous Delivery: deployment](https://www.amazon.com/Continuous-Delivery-Deployment-Automation-Addison-Wesley-dp-0321601912/dp/0321601912/ref=mt_other?_encoding=UTF8&me=&qid=)
