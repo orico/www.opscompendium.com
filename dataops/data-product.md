@@ -3,7 +3,7 @@
 This page collects definitions and notes on treating a data platform as a product.
 
 1. [Definition, phdata.io](https://offers.phdata.io/hubfs/Checklists/Data%20Product%20Definition%20Checklist_D2.pdf)
-2. (good) [A framework for a data product](https://www.datasciencecentral.com/data-product-framework/): accountability, boundaries, contracts, expectations, consumers, knowledge.
+2. (good) [A framework for a data product](https://web.archive.org/web/20250916142915/https://www.datasciencecentral.com/data-product-framework/) (deprecated, found on archive): accountability, boundaries, contracts, expectations, consumers, knowledge.
 3. [A meta discussion on a data platform as a product](https://medium.com/stuart-engineering/how-were-building-our-data-platform-as-a-product-f89142b6547f)
 4. [Build a data platform as a product](http://web.archive.org/web/20220707112131/https://productcoalition.com/how-to-design-and-build-a-data-platform-as-a-product-d22329ff5a3f)
 

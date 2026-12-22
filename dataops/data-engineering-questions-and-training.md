@@ -6,14 +6,14 @@ This page collects interview questions, training prompts, and references for dat
 
 This section lists general interview questions about scale, collaboration, ETL performance, and related topics.
 
-1. [What scales of data have you worked with in the past?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer) [found on archive](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-2. [How do you generally work with the departments that make use of your data?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer) [found on archive](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-3. [Tell me about a time you had performance issues with an ETL. How did you identify this as a performance issue and how did you fix it?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer) [found on archive](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-4. [Describe a time when you found a new use case for an existing database.](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer) [found on archive](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-5. [Describe the most challenging project you’ve worked on. What was your role?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer) [found on archive](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-6. [Think back to a project you’re proud of. What was it that gave you that sense of pride and accomplishment?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer) [found on archive](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-7. [What do you consider to be one of the biggest mistakes you’ve ever made in your previous job?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer) [found on archive](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-8. [Explain the differences between stream processing and data processing, with one caveat: pretend that I’m not familiar with data at all.](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer) [found on archive](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+1. [What scales of data have you worked with in the past?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+2. [How do you generally work with the departments that make use of your data?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+3. [Tell me about a time you had performance issues with an ETL. How did you identify this as a performance issue and how did you fix it?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+4. [Describe a time when you found a new use case for an existing database.](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+5. [Describe the most challenging project you’ve worked on. What was your role?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+6. [Think back to a project you’re proud of. What was it that gave you that sense of pride and accomplishment?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+7. [What do you consider to be one of the biggest mistakes you’ve ever made in your previous job?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+8. [Explain the differences between stream processing and data processing, with one caveat: pretend that I’m not familiar with data at all.](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
 9. What are the considerations when choosing methods of ingesting data to BigQuery?
 10. Have you worked with data science teams? What were your responsibilities?
 11. What are the considerations of choosing Spark vs BigQuery?
@@ -134,7 +134,7 @@ This section lists ways to protect against bad data and related tools.
 This section covers Parquet, Spark, and lake table formats such as Hudi, Delta, and Iceberg.
 
 1. Can you explain the parquet file format?
-2. How is this leveraged by Spark? [https://databricks.com/session/spark-parquet-in-depth](https://databricks.com/session/spark-parquet-in-depth) [found on archive](https://web.archive.org/web/20230323083544/https://www.databricks.com/session/spark-parquet-in-depth)
+2. How is this leveraged by Spark? [https://databricks.com/session/spark-parquet-in-depth](https://web.archive.org/web/20230323083544/https://www.databricks.com/session/spark-parquet-in-depth) (deprecated, found on archive)
 3. What are the shortcomings of parquet and how is it solved by file formats like hudi, delta, iceberg? [https://lakefs.io/hudi-iceberg-and-delta-lake-data-lake-table-formats-compared/](https://lakefs.io/blog/hudi-iceberg-and-delta-lake-data-lake-table-formats-compared/)
 
 ## AWS Glue DataBrew vs Data Wrangler
@@ -147,7 +147,7 @@ This section points at Julien Simon on AWS Glue DataBrew vs Data Wrangler.
 
 This section defines change data capture and why you need it.
 
-[What is a CDC and why do you need it, or how do you use it?](https://rockset.com/blog/change-data-capture-what-it-is-and-how-to-use-it/) [found on archive](https://web.archive.org/web/20250304011315/https://rockset.com/blog/change-data-capture-what-it-is-and-how-to-use-it/) — Change data capture (CDC) is the process of recognising when data has been changed in a source system so a downstream process or system can action. A common use case is to reflect (replication) the change in a different target system so that the data in the systems stay in sync.
+[What is a CDC and why do you need it, or how do you use it?](https://web.archive.org/web/20250304011315/https://rockset.com/blog/change-data-capture-what-it-is-and-how-to-use-it/) (deprecated, found on archive) — Change data capture (CDC) is the process of recognising when data has been changed in a source system so a downstream process or system can action. A common use case is to reflect (replication) the change in a different target system so that the data in the systems stay in sync.
 
 ## Outage handling
 

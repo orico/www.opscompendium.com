@@ -2,7 +2,7 @@
 
 This page collects introductions, principles, topologies, and practice notes on data mesh.
 
-1. What is a [data mesh](https://databricks.com/session_na20/data-mesh-in-practice-how-europes-leading-online-platform-for-fashion-goes-beyond-the-data-lake) [found on archive](https://web.archive.org/web/20230204033351/https://www.databricks.com/session_na20/data-mesh-in-practice-how-europes-leading-online-platform-for-fashion-goes-beyond-the-data-lake)? and in practice.
+1. What is a [data mesh](https://web.archive.org/web/20230204033351/https://www.databricks.com/session_na20/data-mesh-in-practice-how-europes-leading-online-platform-for-fashion-goes-beyond-the-data-lake) (deprecated, found on archive)? and in practice.
 2. Zhamak Dehghani
    - [Introduction to Data Mesh](https://www.youtube.com/watch?v=_bmYXWCxF_Q)
    - [how to move from data lake to distributed data mesh](https://martinfowler.com/articles/data-monolith-to-mesh.html)

@@ -5,7 +5,7 @@ This page collects definitions, build guides, and starting steps for data govern
 1. [Definition](https://www.cleverrepublic.com/services/data-governance/), taken from DAMA
 2. [What is](https://www.imperva.com/learn/data-security/data-governance/) — by Imperva
 3. How to build [part 1](https://www.phdata.io/blog/snowflake-data-governance/), [part 2](https://www.phdata.io/blog/snowflake-data-governance-2/)
-4. [a very thorough article](https://bi-survey.com/data-governance/) [found on archive](https://web.archive.org/web/20241015214547/https://bi-survey.com/data-governance)
+4. [a very thorough article](https://web.archive.org/web/20241015214547/https://bi-survey.com/data-governance) (deprecated, found on archive)
 
 <figure><img src="../.gitbook/assets/image (4).png" alt=""><figcaption><p>a very thorough article</p></figcaption></figure>
 
