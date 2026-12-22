@@ -20,7 +20,7 @@ This page collects guides, frameworks, and articles on building a data strategy.
 11. [create a data strategy](https://medium.com/data-science/data-strategy-make-data-count-fa42b42d409) — a meta discussion
 12. [data strategy for AI](https://medium.com/mmc-writes/the-ai-playbook-how-to-develop-a-data-strategy-for-ai-d74df9486c0e)
 13. [how to create a successful data strategy](https://medium.com/data-science/how-to-create-a-successful-data-strategy-1293bacf463c)
-14. [Definition taken from DAMA](http://web.archive.org/web/20221208205957/https://www.cleverrepublic.com/what-is/data-strategy/), what is [data management](http://web.archive.org/web/20221208204222/https://www.cleverrepublic.com/what-is/data-management/), and [intelligence](https://www.cleverrepublic.com/what-is/data-intelligence/)
+14. [Definition taken from DAMA](http://web.archive.org/web/20221208205957/https://www.cleverrepublic.com/what-is/data-strategy/), what is [data management](http://web.archive.org/web/20221208204222/https://www.cleverrepublic.com/what-is/data-management/), and [intelligence](https://web.archive.org/web/20221208185426/https://www.cleverrepublic.com/what-is/data-intelligence/)
 15. [Data Strategy: Good Data vs. Bad Data](https://medium.com/data-science/data-strategy-good-data-vs-bad-data-d40f85d7ba4e)
 16. [Data strategy in progress](https://dasbarrett.medium.com/data-strategy-in-progress-53e5e341ff7)
 17. Series: Big data strategy, [Part 1](https://francesco-ai.medium.com/big-data-strategy-i-tips-for-analyzing-your-data-963292a43105), [Part 2](https://francesco-ai.medium.com/big-data-strategy-part-ii-a-data-maturity-map-8e41db568625), [Part 3](https://francesco-ai.medium.com/big-data-strategy-part-iii-is-your-company-data-driven-acf871c38001)
@@ -44,8 +44,8 @@ These links and images no longer work. The original wording is kept here. A same
 - Become Data-Driven or Perish: Why your company needs a Data Strategy and not just more Data People. This address no longer opens: https://towardsdatascience.com/become-data-driven-or-perish-why-your-company-needs-a-data-strategy-and-not-just-more-data-people-aa5d435c2f9
 - create a data strategy. This address no longer opens: https://towardsdatascience.com/data-strategy-make-data-count-fa42b42d409
 - how to create a successful data strategy. This address no longer opens: https://towardsdatascience.com/how-to-create-a-successful-data-strategy-1293bacf463c
-- Definition taken from DAMA. This address no longer opens: https://www.cleverrepublic.com/what-is/data-strategy/
-- what is data management. This address no longer opens: https://www.cleverrepublic.com/what-is/data-management/
+- Definition taken from DAMA. This address no longer opens: https://web.archive.org/web/20221208205957/https://www.cleverrepublic.com/what-is/data-strategy/
+- what is data management. This address no longer opens: https://web.archive.org/web/20221208204222/https://www.cleverrepublic.com/what-is/data-management/
 - Data Strategy: Good Data vs. Bad Data. This address no longer opens: https://towardsdatascience.com/data-strategy-good-data-vs-bad-data-d40f85d7ba4e
 - from a product POV. This address no longer opens: https://towardsdatascience.com/connect-the-dots-in-data-strategy-56f65a1e63a5
 - Data Advantage Matrix. This address no longer opens: https://towardsdatascience.com/data-advantage-matrix-a-new-way-to-think-about-data-strategy-4178cd2f520a

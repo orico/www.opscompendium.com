@@ -19,7 +19,7 @@ This section is reading on monitoring models, dependencies, features, and produc
 
 This subsection is data drift, concept drift, estimators, and Alibi Detect.
 
-1. [Data & concept drifts](https://deepchecks.com/how-to-monitor-ml-models-in-production/), [2](https://www.explorium.ai/blog/understanding-and-handling-data-and-concept-drift/)
+1. [Data & concept drifts](https://deepchecks.com/how-to-monitor-ml-models-in-production/), [2](https://www.explorium.ai/blog/explorium-guides/understanding-and-handling-data-and-concept-drift/)
 2. (good) [Inferring Concept Drift Without Labeled Data](https://concept-drift.fastforwardlabs.com/). Also talks about stream-based drift by Cloudera — Fast Forward Labs.
 3. Arize.ai
    - Data, concept, [feature drifts](https://medium.com/data-science/using-statistical-distance-metrics-for-machine-learning-observability-4c874cded78) — various comparisons between train/prod/validation time windows, diff models, A/B testing etc., and how to measure drifts
@@ -39,10 +39,10 @@ This subsection is data drift, concept drift, estimators, and Alibi Detect.
 This subsection compares MLOps monitoring landscapes and curated tool lists.
 
 - [State of MLOps](https://www.stateofmlops.com) (by me), [Medium](https://cohenori.medium.com/mlops-monitoring-market-review-66904f0863bb) article, open-source [Airtable](https://airtable.com/shr4rfiuOIVjMhvhL).
-- [MLOps.toys](https://mlops.toys/) — A curated list of MLOps projects by [Aporia](http://web.archive.org/web/20260725060446/https://www.aporia.com/)
+- [MLOps.toys](https://web.archive.org/web/20260711210520/http://mlops.toys/) — A curated list of MLOps projects by [Aporia](http://web.archive.org/web/20260725060446/https://www.aporia.com/)
 - [Neptune.AI](http://web.archive.org/web/20230610222659/https://mlops.neptune.ai/) MLOps tools landscape
-- [Ambiata](https://www.ambiata.com/blog/2020-12-07-mlops-tools/) how to choose the best MLOps tools
-- [LakeFS](https://lakefs.io/the-state-of-data-engineering-in-2021/) on the state of data engineering — has monitoring and observability inside
+- [Ambiata](https://web.archive.org/web/20250320111519/https://ambiata.com/blog/2020-12-07-mlops-tools/) how to choose the best MLOps tools
+- [LakeFS](https://lakefs.io/blog/the-state-of-data-engineering-in-2021/) on the state of data engineering — has monitoring and observability inside
 - [The NLP Pandect](https://github.com/ivan-bilan/The-NLP-Pandect#mlops-for-nlp) — MLOps for NLP
 - [ml-ops.org](https://ml-ops.org/)
 - [Awesome production ML](https://github.com/EthicalML/awesome-production-machine-learning/)
@@ -63,8 +63,8 @@ These links and images no longer work. The original wording is kept here. A same
 - Monitor model performance in production. This address no longer opens: https://towardsdatascience.com/the-playbook-to-monitor-your-models-performance-in-production-ec06c1cc3245
 - use cases - i.e., how to use statistical differences/distances. This address no longer opens: https://towardsdatascience.com/using-statistical-distance-metrics-for-machine-learning-observability-4c874cded78
 - Some advice on medium. This address no longer opens: https://towardsdatascience.com/concept-drift-and-model-decay-in-machine-learning-a98a809ea8d4
-- What is concept drift and why does it go undetected. Breaking down concept drit and explaining the best methods to avoid it. This address no longer opens: https://censius.ai/blogs/what-is-concept-drift-and-why-does-it-go-undetected
-- How does data drift hamper AI performance. Understand how data drift affect peak AI performance and how you can detect it. This address no longer opens: https://censius.ai/blogs/data-drift-barrier-to-ai-performance
-- by Aporia. This address no longer opens: https://aporia.com
-- Neptune.AI MLOPS tools landscape. This address no longer opens: https://mlops.neptune.ai/
-- Twimlai ML AI solutions. This address no longer opens: https://twimlai.com/solutions/
+- What is concept drift and why does it go undetected. Breaking down concept drit and explaining the best methods to avoid it. This address no longer opens: https://web.archive.org/web/20240416043659/https://censius.ai/blogs/what-is-concept-drift-and-why-does-it-go-undetected
+- How does data drift hamper AI performance. Understand how data drift affect peak AI performance and how you can detect it. This address no longer opens: https://web.archive.org/web/20250320190749/https://censius.ai/blogs/data-drift-barrier-to-ai-performance
+- by Aporia. This address no longer opens: https://web.archive.org/web/20260813002946/https://www.aporia.com/
+- Neptune.AI MLOPS tools landscape. This address no longer opens: https://web.archive.org/web/20230610222659/https://mlops.neptune.ai/
+- Twimlai ML AI solutions. This address no longer opens: https://web.archive.org/web/20260218082019/https://twimlai.com/solutions/

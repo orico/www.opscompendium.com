@@ -6,24 +6,24 @@ This page collects interview questions, training prompts, and references for dat
 
 This section lists general interview questions about scale, collaboration, ETL performance, and related topics.
 
-1. [What scales of data have you worked with in the past?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-2. [How do you generally work with the departments that make use of your data?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-3. [Tell me about a time you had performance issues with an ETL. How did you identify this as a performance issue and how did you fix it?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-4. [Describe a time when you found a new use case for an existing database.](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-5. [Describe the most challenging project you’ve worked on. What was your role?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-6. [Think back to a project you’re proud of. What was it that gave you that sense of pride and accomplishment?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-7. [What do you consider to be one of the biggest mistakes you’ve ever made in your previous job?](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
-8. [Explain the differences between stream processing and data processing, with one caveat: pretend that I’m not familiar with data at all.](https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+1. [What scales of data have you worked with in the past?](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+2. [How do you generally work with the departments that make use of your data?](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+3. [Tell me about a time you had performance issues with an ETL. How did you identify this as a performance issue and how did you fix it?](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+4. [Describe a time when you found a new use case for an existing database.](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+5. [Describe the most challenging project you’ve worked on. What was your role?](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+6. [Think back to a project you’re proud of. What was it that gave you that sense of pride and accomplishment?](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+7. [What do you consider to be one of the biggest mistakes you’ve ever made in your previous job?](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
+8. [Explain the differences between stream processing and data processing, with one caveat: pretend that I’m not familiar with data at all.](https://web.archive.org/web/20251009074719/https://business.linkedin.com/talent-solutions/resources/interviewing-talent/data-engineer)
 9. What are the considerations when choosing methods of ingesting data to BigQuery?
 10. Have you worked with data science teams? What were your responsibilities?
 11. What are the considerations of choosing Spark vs BigQuery?
-12. What are the differences between ETL and ELT? [1](https://www.guru99.com/etl-vs-elt.html), [2](https://www.xplenty.com/blog/etl-vs-elt/)
+12. What are the differences between ETL and ELT? [1](https://www.guru99.com/etl-vs-elt.html), [2](https://www.integrate.io/blog/etl-vs-elt/)
 
 <figure><img src="../.gitbook/assets/0" alt=""><figcaption><p>ETL and ELT</p><p>Credit: <a href="https://www.guru99.com/etl-vs-elt.html">guru99/david taylor</a></p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/1" alt=""><figcaption><p>ETL and ELT</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2" alt=""><figcaption><p>ETL and ELT</p><p>Credit: <a href="https://www.xplenty.com/blog/etl-vs-elt/">mark smallcombe</a></p></figcaption></figure>
+<figure><img src="../.gitbook/assets/2" alt=""><figcaption><p>ETL and ELT</p><p>Credit: <a href="https://www.integrate.io/blog/etl-vs-elt/">mark smallcombe</a></p></figcaption></figure>
 
 ## CAP Theorem
 
@@ -124,18 +124,18 @@ This section lists ways to protect against bad data and related tools.
 1. How can you protect yourself from bad data? Data validation, TDDA, monitoring.
 2. Tools:
    - Type validation: [typeguard](https://github.com/agronholm/typeguard)
-   - Data validation [pydantic](https://pydantic-docs.helpmanual.io/usage/dataclasses/)
+   - Data validation [pydantic](https://pydantic.dev/docs/validation/latest/concepts/dataclasses/)
    - Test driven: [tdda](https://github.com/tdda/tdda)
    - Data quality: [great expectations](https://greatexpectations.io/)
-   - Saas: [SuperConductive by GE](https://superconductive.ai/)
+   - Saas: [SuperConductive by GE](https://greatexpectations.io/)
 
 ## File formats
 
 This section covers Parquet, Spark, and lake table formats such as Hudi, Delta, and Iceberg.
 
 1. Can you explain the parquet file format?
-2. How is this leveraged by Spark? [https://databricks.com/session/spark-parquet-in-depth](https://databricks.com/session/spark-parquet-in-depth)
-3. What are the shortcomings of parquet and how is it solved by file formats like hudi, delta, iceberg? [https://lakefs.io/hudi-iceberg-and-delta-lake-data-lake-table-formats-compared/](https://lakefs.io/hudi-iceberg-and-delta-lake-data-lake-table-formats-compared/)
+2. How is this leveraged by Spark? [https://web.archive.org/web/20230323083544/https://www.databricks.com/session/spark-parquet-in-depth](https://web.archive.org/web/20230323083544/https://www.databricks.com/session/spark-parquet-in-depth)
+3. What are the shortcomings of parquet and how is it solved by file formats like hudi, delta, iceberg? [https://lakefs.io/blog/hudi-iceberg-and-delta-lake-data-lake-table-formats-compared/](https://lakefs.io/blog/hudi-iceberg-and-delta-lake-data-lake-table-formats-compared/)
 
 ## AWS Glue DataBrew vs Data Wrangler
 
@@ -147,7 +147,7 @@ This section points at Julien Simon on AWS Glue DataBrew vs Data Wrangler.
 
 This section defines change data capture and why you need it.
 
-[What is a CDC and why do you need it, or how do you use it?](https://rockset.com/blog/change-data-capture-what-it-is-and-how-to-use-it/) — Change data capture (CDC) is the process of recognising when data has been changed in a source system so a downstream process or system can action. A common use case is to reflect (replication) the change in a different target system so that the data in the systems stay in sync.
+[What is a CDC and why do you need it, or how do you use it?](https://web.archive.org/web/20250304011315/https://rockset.com/blog/change-data-capture-what-it-is-and-how-to-use-it/) — Change data capture (CDC) is the process of recognising when data has been changed in a source system so a downstream process or system can action. A common use case is to reflect (replication) the change in a different target system so that the data in the systems stay in sync.
 
 ## Outage handling
 
@@ -205,5 +205,5 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - 3. This address no longer opens: https://blog.panoply.io/etl-vs-elt-the-difference-is-in-the-how
-- Can you explain the parquet file format? This address no longer opens: https://parquet.apache.org/documentation/latest/
+- Can you explain the parquet file format? This address no longer opens: https://web.archive.org/web/20220214185029/https://parquet.apache.org/documentation/latest/
 - Join strategies #2. This address no longer opens: https://towardsdatascience.com/strategies-of-spark-join-c0e7b4572bcf

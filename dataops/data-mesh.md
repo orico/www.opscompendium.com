@@ -2,7 +2,7 @@
 
 This page collects introductions, principles, topologies, and practice notes on data mesh.
 
-1. What is a [data mesh](https://databricks.com/session_na20/data-mesh-in-practice-how-europes-leading-online-platform-for-fashion-goes-beyond-the-data-lake)? and in practice.
+1. What is a [data mesh](https://web.archive.org/web/20230204033351/https://www.databricks.com/session_na20/data-mesh-in-practice-how-europes-leading-online-platform-for-fashion-goes-beyond-the-data-lake)? and in practice.
 2. Zhamak Dehghani
    - [Introduction to Data Mesh](https://www.youtube.com/watch?v=_bmYXWCxF_Q)
    - [how to move from data lake to distributed data mesh](https://martinfowler.com/articles/data-monolith-to-mesh.html)
@@ -18,7 +18,7 @@ This page collects introductions, principles, topologies, and practice notes on 
 6. [Data Mesh & MLOps using a data platform.](https://medium.com/swlh/building-a-data-platform-to-enable-analytics-and-ai-driven-innovation-1bd95e37efb9)
 7. [Explained](https://medium.com/@david.c.dupuis/data-mesh-explained-a95b6ae50878)
 8. [The next gen of architecture](https://datagrad.medium.com/data-mesh-transition-to-next-generation-of-data-architecture-832c4bc27e9f)
-9. [how not to mesh it - monte carlo](https://www.montecarlodata.com/blog-what-is-a-data-mesh-and-how-not-to-mesh-it-up/)
+9. [how not to mesh it - monte carlo](https://montecarlo.ai/blog-what-is-a-data-mesh-and-how-not-to-mesh-it-up)
 10. [building data mesh using lake house approach](https://www.youtube.com/watch?v=YPYODx4Pfdc) by AWS
 11. [enterprise data mesh by oracle](https://www.oracle.com/a/ocom/docs/datamesh-ebook.pdf)
 12. [deconstructing data mesh principles](https://medium.com/slalom-data-ai/data-mesh-232e50f42e66)

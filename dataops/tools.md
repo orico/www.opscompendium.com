@@ -30,7 +30,7 @@ This page lists data tools for change capture, lakes, pipelines, BI, integration
 
    - [Superset](https://superset.apache.org/) — Apache Superset is a modern data exploration and visualization platform.
 - [Stitch](https://www.stitchdata.com/) — Stitch rapidly moves data from 130+ sources into a data warehouse so you can get to answers faster, no coding required.
-- [SnowPlow](https://snowplowanalytics.com/) — generate [complete, accurate and well-structured event data](http://web.archive.org/web/20220601204852/https://snowplowanalytics.com/web-and-mobile-data/) across all platforms and channels in a common format, with the Snowplow Behavioral Data Platform.
+- [SnowPlow](https://snowplow.io/) — generate [complete, accurate and well-structured event data](http://web.archive.org/web/20220601204852/https://snowplowanalytics.com/web-and-mobile-data/) across all platforms and channels in a common format, with the Snowplow Behavioral Data Platform.
 - [Workato](https://www.workato.com/) — a single platform for integration and workflow automation across your organization.
 - [AWS Deequ](https://aws.amazon.com/blogs/big-data/test-data-quality-at-scale-with-deequ/) — test data quality at scale.
 
@@ -40,4 +40,4 @@ This page lists data tools for change capture, lakes, pipelines, BI, integration
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Generate complete, accurate and well-structured event data. This address no longer opens: https://snowplowanalytics.com/web-and-mobile-data/
+- Generate complete, accurate and well-structured event data. This address no longer opens: https://web.archive.org/web/20220601204852/https://snowplowanalytics.com/web-and-mobile-data/

@@ -2,7 +2,7 @@
 
 This page lists continuous integration products and a GitHub Actions example.
 
-- [Travis](https://travis-ci.org/)
+- [Travis](https://www.travis-ci.com/)
 - [Circle CI](https://circleci.com/)
 - [TeamCity](https://www.jetbrains.com/teamcity/)
 - [Jenkins](https://www.jenkins.io/)
