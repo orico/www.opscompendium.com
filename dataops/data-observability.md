@@ -23,5 +23,5 @@ This section lists Monte Carlo, BigEye, Databand, and DQOps.
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Databand. This address no longer opens: https://web.archive.org/web/20231208161414/https://databand.ai/
-- What is data observability and what is the dataOps cycle. This address no longer opens: https://web.archive.org/web/20231208161417/https://databand.ai/data-observability/
+- Databand. This address no longer opens: https://databand.ai [found on archive](https://web.archive.org/web/20231208161414/https://databand.ai/)
+- What is data observability and what is the dataOps cycle. This address no longer opens: https://databand.ai/data-observability/ [found on archive](https://web.archive.org/web/20231208161417/https://databand.ai/data-observability/)

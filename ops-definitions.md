@@ -4,7 +4,7 @@ This page compares DevOps with nearby operations roles, and it quotes a definiti
 
 - [Dev vs ops, vs devops vs sre: history and details by Google.](https://www.youtube.com/watch?v=tEylFyxbDLE&list=PLIivdWyY5sqJrKl7D2u-gmis8h9K66qoj&index=2)
 - [SRE vs DevOps](https://medium.com/hackernoon/sre-vs-devops-the-dilemma-f7054714525c)
-- [CloudOps vs DevOps](https://web.archive.org/web/20210928093232/https://victorops.com/blog/what-is-cloudops-vs-devops)
+- [CloudOps vs DevOps](https://victorops.com/blog/what-is-cloudops-vs-devops) [found on archive](https://web.archive.org/web/20210928093232/https://victorops.com/blog/what-is-cloudops-vs-devops)
 - [ITOps vs DevOps](https://www.graylog.org/post/itops-vs-devops-what-is-the-difference)
 - [AIOps](https://www.appdynamics.com/what-is-ai-ops/)
 - [Definition](http://web.archive.org/web/20231001113410/https://dzone.com/articles/dev-vs-ops-and-devops)

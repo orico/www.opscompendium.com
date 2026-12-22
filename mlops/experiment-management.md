@@ -31,7 +31,7 @@ This section is Databricks tools, Spark ML, MLflow, and spark-sklearn notes.
 1. [Koalas](https://github.com/databricks/koalas) — pandas API on Apache Spark
 2. [Intro to DB on Spark](https://www.youtube.com/watch?v=DqihOzZl5jM&list=PLTPXxbhUt-YV-CwJTiE36C-0le8wlFJ5G&index=5), has some basic sklearn-like tools and other custom operations such as a single-vector-based aggregator for using features as an input to a model
 3. [Pyspark.ml](http://web.archive.org/web/20210120184921/https://spark.apache.org/docs/latest/api/python/pyspark.ml.html)
-4. [Keras as a single node (no Spark)](https://web.archive.org/web/20191021234648/https://docs.databricks.com/applications/deep-learning/single-node-training/keras.html)
+4. [Keras as a single node (no Spark)](https://docs.databricks.com/applications/deep-learning/single-node-training/keras.html) [found on archive](https://web.archive.org/web/20191021234648/https://docs.databricks.com/applications/deep-learning/single-node-training/keras.html)
 5. [Horovod for distributed Keras (and more)](https://docs.databricks.com/aws/en/archive/machine-learning/train-model/mnist-tensorflow-keras)
 6. [Documentation](https://docs.databricks.com/index.html) (read me; has all libraries)
 7. [Medium tutorial](https://medium.com/data-science/how-to-train-your-neural-networks-in-parallel-with-keras-and-apache-spark-ea8a3f48cae6), explains the three pros of Databricks with examples of using native and non-native algorithms
@@ -63,7 +63,7 @@ from spark_sklearn import GridSearchCV
 14. [Saving, loading, deployment](https://docs.databricks.com/aws/en/mlflow/models)
     - [AWS SageMaker](http://web.archive.org/web/20190920061714/https://docs.databricks.com/applications/mlflow/model-examples.html#scikit-learn-model-deployment-on-sagemaker)
     - [Medium](https://medium.com/data-science/a-different-way-to-deploy-a-python-model-over-spark-2da4d625f73e) and sklearn random trees
-15. [How to productionalize your model using Databricks Spark 2.0 on YouTube](https://web.archive.org/web/20230323014232/https://www.databricks.com/session/how-to-productionize-your-machine-learning-models-using-apache-spark-mllib-2-x)
+15. [How to productionalize your model using Databricks Spark 2.0 on YouTube](https://databricks.com/session/how-to-productionize-your-machine-learning-models-using-apache-spark-mllib-2-x) [found on archive](https://web.archive.org/web/20230323014232/https://www.databricks.com/session/how-to-productionize-your-machine-learning-models-using-apache-spark-mllib-2-x)
 
 ## Deprecated links
 
@@ -72,13 +72,13 @@ These links and images no longer work. The original wording is kept here. A same
 {% endhint %}
 
 - Trains - open source. This address no longer opens: https://heartbeat.fritz.ai/trains-all-aboard-ba92a728eb6d
-- Best practices. This address no longer opens: https://web.archive.org/web/20260206183533/https://www.bi4all.pt/en/news/en-blog/apache-spark-best-practices/
-- Pyspark.ml. This address no longer opens: https://web.archive.org/web/20210120184921/https://spark.apache.org/docs/latest/api/python/pyspark.ml.html
+- Best practices. This address no longer opens: https://www.bi4all.pt/en/news/en-blog/apache-spark-best-practices/ [found on archive](https://web.archive.org/web/20260206183533/https://www.bi4all.pt/en/news/en-blog/apache-spark-best-practices/)
+- Pyspark.ml. This address no longer opens: https://spark.apache.org/docs/latest/api/python/pyspark.ml.html [found on archive](https://web.archive.org/web/20210120184921/https://spark.apache.org/docs/latest/api/python/pyspark.ml.html)
 - Medium tutorial. This address no longer opens: https://towardsdatascience.com/how-to-train-your-neural-networks-in-parallel-with-keras-and-apache-spark-ea8a3f48cae6
 - systemML notebooks (didnt read). This address no longer opens: https://systemds.apache.org/get-started.html
-- Ref. This address no longer opens: https://web.archive.org/web/20190920232508/https://mapr.com/blog/predicting-airbnb-listing-prices-scikit-learn-and-apache-spark/
-- machine learning (ebook). This address no longer opens: https://web.archive.org/web/20200122215157/https://mapr.com/ebook/machine-learning-logistics/
-- Airbnb example using spark and sklearn,cross_val& grid search comparison vs joblib. This address no longer opens: https://web.archive.org/web/20190920232508/https://mapr.com/blog/predicting-airbnb-listing-prices-scikit-learn-and-apache-spark/
+- Ref. This address no longer opens: https://mapr.com/blog/predicting-airbnb-listing-prices-scikit-learn-and-apache-spark/ [found on archive](https://web.archive.org/web/20190920232508/https://mapr.com/blog/predicting-airbnb-listing-prices-scikit-learn-and-apache-spark/)
+- machine learning (ebook). This address no longer opens: https://mapr.com/ebook/machine-learning-logistics/ [found on archive](https://web.archive.org/web/20200122215157/https://mapr.com/ebook/machine-learning-logistics/)
+- Airbnb example using spark and sklearn,cross_val& grid search comparison vs joblib. This address no longer opens: https://mapr.com/blog/predicting-airbnb-listing-prices-scikit-learn-and-apache-spark/ [found on archive](https://web.archive.org/web/20190920232508/https://mapr.com/blog/predicting-airbnb-listing-prices-scikit-learn-and-apache-spark/)
 - Sklearn example 2, tfidf. This address no longer opens: http://cdn2.hubspot.net/hubfs/438089/notebooks/ML/scikit-learn/demo_-_1_-_sklearn.html
-- Aws sagemaker. This address no longer opens: https://web.archive.org/web/20190920061714/https://docs.databricks.com/applications/mlflow/model-examples.html
+- Aws sagemaker. This address no longer opens: https://docs.databricks.com/applications/mlflow/model-examples.html#scikit-learn-model-deployment-on-sagemaker [found on archive](https://web.archive.org/web/20190920061714/https://docs.databricks.com/applications/mlflow/model-examples.html)
 - Medium and sklearn random trees. This address no longer opens: https://towardsdatascience.com/a-different-way-to-deploy-a-python-model-over-spark-2da4d625f73e

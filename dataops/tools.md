@@ -40,4 +40,4 @@ This page lists data tools for change capture, lakes, pipelines, BI, integration
 These links and images no longer work. The original wording is kept here. A same-resource copy, when one was checked, is used above.
 {% endhint %}
 
-- Generate complete, accurate and well-structured event data. This address no longer opens: https://web.archive.org/web/20220601204852/https://snowplowanalytics.com/web-and-mobile-data/
+- Generate complete, accurate and well-structured event data. This address no longer opens: https://snowplowanalytics.com/web-and-mobile-data/ [found on archive](https://web.archive.org/web/20220601204852/https://snowplowanalytics.com/web-and-mobile-data/)
