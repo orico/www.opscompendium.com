@@ -12,7 +12,7 @@ This section introduces data warehouses, lakehouses, Snowflake, data marts, and 
 3. [What is SnowFlake](https://www.stitchdata.com/resources/snowflake/), [2](http://web.archive.org/web/20230401004452/https://www.slalom.com/insights/snowflake-implementation-success) — Snowflake decouples the storage and compute functions, which means organizations that have high storage demands but less need for CPU cycles, or vice versa, don’t have to pay for an integrated bundle that requires them to pay for both. Users can scale up or down as needed and pay for only the resources they use.
    - [get started with SF](https://www.phdata.io/blog/getting-started-with-snowflake/)
 4. Data mart
-   - [talend on data marts](https://www.talend.com/resources/what-is-data-mart/) + 3 types (dependent, independent, hybrid)
+   - [talend on data marts](https://www.qlik.com/us/data-warehouse/data-mart) + 3 types (dependent, independent, hybrid)
    - (good) [netsuite on data marts](https://www.netsuite.com/portal/resource/articles/data-warehouse/data-mart.shtml) — the three types above, plus structures (star, snowflake, denormalized) and comparisons
    - [basic intro](https://study.com/academy/lesson/what-is-a-data-mart-design-types-example.html)
 5. Data lake
